@@ -27,7 +27,7 @@
     "security:audit": "npm audit --audit-level=low"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "fake-indexeddb": "^6.2.7",
     "typescript": "^7.0.2"
   }
